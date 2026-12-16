@@ -1,0 +1,2 @@
+N,T,ros1_M,ros1_ms,explicit_M,explicit_ms,max_diff_ros1_vs_exp,max_diff_opt_vs_basic
+200,2.0,300,15.641,8000,44.915,5.680e-08,1.351e-13
